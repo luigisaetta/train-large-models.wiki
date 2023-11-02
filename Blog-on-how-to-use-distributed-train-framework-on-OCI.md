@@ -1,1 +1,1 @@
-[Blog](https://blogs.oracle.com/ai-and-datascience/post/multi-gpu-multi-node-finetuning-llama2-oci)
+[Multi-GPU multinode fine-tuning Llama2 on OCI Data Science](https://blogs.oracle.com/ai-and-datascience/post/multi-gpu-multi-node-finetuning-llama2-oci)
